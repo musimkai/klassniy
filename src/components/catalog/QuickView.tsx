@@ -2,7 +2,7 @@
 import { useEffect, useState } from 'react';
 import { Heart, ThumbsUp } from 'lucide-react';
 import { Modal } from '@/components/ui/Modal';
-import { Sneaker } from '@/components/ui/Sneaker';
+import { ProductImage } from '@/components/ui/ProductImage';
 import { Price } from '@/components/ui/Price';
 import { Button } from '@/components/ui/Button';
 import { IconButton } from '@/components/ui/IconButton';
@@ -28,7 +28,7 @@ export function QuickView() {
       {product && (
         <div className="grid md:grid-cols-2">
           <div className="flex items-center justify-center bg-surface-2 p-8 md:rounded-l-panel">
-            <Sneaker palette={product.palette} high={product.high} title={`${product.brand} ${product.name}`} className="w-full drop-shadow-[0_20px_24px_rgba(0,0,0,.5)]" />
+            <ProductImage product={product} className="w-full drop-shadow-[0_20px_24px_rgba(0,0,0,.5)]" />
           </div>
           <div className="flex flex-col p-8">
             <p className="text-xs uppercase tracking-widest text-dim">{CATEGORY_LABELS[product.category]}</p>

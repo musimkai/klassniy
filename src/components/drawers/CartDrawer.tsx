@@ -2,7 +2,7 @@
 import { useState } from 'react';
 import { Minus, Plus, Trash2 } from 'lucide-react';
 import { Drawer, EmptyState } from './Drawer';
-import { Sneaker } from '@/components/ui/Sneaker';
+import { ProductImage } from '@/components/ui/ProductImage';
 import { Button } from '@/components/ui/Button';
 import { Price } from '@/components/ui/Price';
 import { useCart } from '@/store/cart';
@@ -52,7 +52,7 @@ export function CartDrawer() {
             return (
               <li key={`${i.productId}-${i.size}`} className="flex gap-4 py-5">
                 <div className="flex h-20 w-24 shrink-0 items-center justify-center rounded-xl bg-surface-2 p-2">
-                  <Sneaker palette={p.palette} high={p.high} className="w-full" />
+                  <ProductImage product={p} className="w-full" />
                 </div>
                 <div className="flex min-w-0 flex-1 flex-col">
                   <div className="flex items-start justify-between gap-2">

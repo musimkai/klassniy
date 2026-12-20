@@ -2,7 +2,7 @@
 import { useEffect, useState } from 'react';
 import { Check, Heart, Plus, ThumbsUp, X } from 'lucide-react';
 import type { Product } from '@/types/product';
-import { Sneaker } from '@/components/ui/Sneaker';
+import { ProductImage } from '@/components/ui/ProductImage';
 import { Price } from '@/components/ui/Price';
 import { IconButton } from '@/components/ui/IconButton';
 import { SizePicker } from './SizePicker';
@@ -56,9 +56,8 @@ export function ProductCard({ product }: { product: Product }) {
         aria-label={`Быстрый просмотр: ${product.brand} ${product.name}`}
         className="flex aspect-[4/3] w-full items-center justify-center px-8 pb-2 pt-10"
       >
-        <Sneaker
-          palette={product.palette}
-          high={product.high}
+        <ProductImage
+          product={product}
           className="w-full drop-shadow-[0_14px_16px_rgba(0,0,0,.45)] transition-transform duration-300 [transition-timing-function:var(--ease)] group-hover:-translate-y-1.5 group-hover:-rotate-2"
         />
       </button>

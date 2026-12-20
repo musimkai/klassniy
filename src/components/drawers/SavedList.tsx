@@ -1,6 +1,6 @@
 'use client';
 import { ShoppingBag, X } from 'lucide-react';
-import { Sneaker } from '@/components/ui/Sneaker';
+import { ProductImage } from '@/components/ui/ProductImage';
 import { Price } from '@/components/ui/Price';
 import { getProduct } from '@/lib/products';
 import { useUI } from '@/store/ui';
@@ -29,7 +29,7 @@ export function SavedList({ ids, onRemove, extra }: Props) {
             >
               <X size={16} strokeWidth={1.5} />
             </button>
-            <div className="px-4 pb-1 pt-8"><Sneaker palette={p.palette} high={p.high} className="w-full" /></div>
+            <div className="px-4 pb-1 pt-8"><ProductImage product={p} className="w-full" /></div>
             <div className="px-4 pb-4">
               <h3 className="truncate text-sm font-medium">{p.brand} {p.name}</h3>
               <Price value={p.price} className="text-sm" />

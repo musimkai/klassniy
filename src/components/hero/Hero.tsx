@@ -2,12 +2,12 @@
 import { useEffect, useState } from 'react';
 import { ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/Button';
-import { Sneaker } from '@/components/ui/Sneaker';
+import { ProductImage } from '@/components/ui/ProductImage';
 import { Price } from '@/components/ui/Price';
 import { HeroArc } from './HeroArc';
 import { getProduct } from '@/lib/products';
 
-const SLIDES = ['hoop-mid', 'terrace-og', 'boost-350']
+const SLIDES = ['jordan-1-mid', 'af1-07', 'air-max-90']
   .map((id) => getProduct(id))
   .filter((p): p is NonNullable<typeof p> => !!p);
 
@@ -70,7 +70,7 @@ export function Hero() {
           />
           <div key={slide.id} className="slide-in relative w-full max-w-[640px]">
             <div className="float">
-              <Sneaker palette={slide.palette} high={slide.high} title={`${slide.brand} ${slide.name}`} className="w-full drop-shadow-[0_30px_40px_rgba(0,0,0,.5)]" />
+              <ProductImage product={slide} priority className="w-full drop-shadow-[0_30px_40px_rgba(0,0,0,.5)]" />
             </div>
             <div className="absolute bottom-0 right-2 rounded-full border border-line bg-bg/70 px-4 py-2 text-sm text-muted backdrop-blur">
               {slide.brand} {slide.name} · <Price value={slide.price} className="text-sm" />
