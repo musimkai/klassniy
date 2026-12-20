@@ -7,7 +7,7 @@ import { Price } from '@/components/ui/Price';
 import { HeroArc } from './HeroArc';
 import { getProduct } from '@/lib/products';
 
-const SLIDES = ['jordan-1-mid', 'af1-07', 'air-max-90']
+const SLIDES = ['jordan-1-mid', 'vomero-5', 'dunk-low']
   .map((id) => getProduct(id))
   .filter((p): p is NonNullable<typeof p> => !!p);
 

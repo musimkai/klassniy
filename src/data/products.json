@@ -1,10 +1,10 @@
 [
   {
-    "id": "af1-07",
-    "name": "Air Force 1 '07",
+    "id": "jordan-1-mid",
+    "name": "Air Jordan 1 Mid",
     "brand": "Nike",
-    "price": 14990,
-    "category": "lifestyle",
+    "price": 18990,
+    "category": "basketball",
     "sizes": [
       38,
       39,
@@ -21,13 +21,15 @@
       "accent": "#111113",
       "sole": "#B9B9BE",
       "toe": "#C9C9CD"
-    }
+    },
+    "high": true,
+    "isNew": true
   },
   {
-    "id": "dunk-low",
-    "name": "Dunk Low",
+    "id": "af1-07",
+    "name": "Air Force 1 '07",
     "brand": "Nike",
-    "price": 13990,
+    "price": 14990,
     "category": "lifestyle",
     "sizes": [
       38,
@@ -47,11 +49,11 @@
     }
   },
   {
-    "id": "jordan-1-mid",
-    "name": "Air Jordan 1 Mid",
+    "id": "dunk-low",
+    "name": "Dunk Low",
     "brand": "Nike",
-    "price": 18990,
-    "category": "basketball",
+    "price": 13990,
+    "category": "lifestyle",
     "sizes": [
       39,
       40,
@@ -67,15 +69,13 @@
       "accent": "#EDEDEF",
       "sole": "#8A6A4A",
       "toe": "#26262A"
-    },
-    "high": true,
-    "isNew": true
+    }
   },
   {
-    "id": "air-max-90",
-    "name": "Air Max 90",
+    "id": "dunk-low-white",
+    "name": "Dunk Low White",
     "brand": "Nike",
-    "price": 16990,
+    "price": 12990,
     "category": "lifestyle",
     "sizes": [
       40,
@@ -90,13 +90,14 @@
       "accent": "#C8461C",
       "sole": "#A5A5AA",
       "toe": "#5E5E64"
-    }
+    },
+    "isNew": true
   },
   {
-    "id": "air-max-97",
-    "name": "Air Max 97",
+    "id": "full-force-low",
+    "name": "Full Force Low",
     "brand": "Nike",
-    "price": 21990,
+    "price": 15990,
     "category": "lifestyle",
     "sizes": [
       40,
@@ -116,11 +117,11 @@
     "isNew": true
   },
   {
-    "id": "pegasus-41",
-    "name": "Pegasus 41",
+    "id": "cortez",
+    "name": "Cortez",
     "brand": "Nike",
-    "price": 12990,
-    "category": "running",
+    "price": 10990,
+    "category": "lifestyle",
     "sizes": [
       38,
       39,
@@ -138,11 +139,11 @@
     }
   },
   {
-    "id": "vomero-5",
-    "name": "Zoom Vomero 5",
+    "id": "killshot-2",
+    "name": "Killshot 2",
     "brand": "Nike",
-    "price": 17490,
-    "category": "running",
+    "price": 12490,
+    "category": "lifestyle",
     "sizes": [
       38,
       39,
@@ -162,11 +163,11 @@
     }
   },
   {
-    "id": "blazer-mid-77",
-    "name": "Blazer Mid '77",
+    "id": "p-6000",
+    "name": "P-6000",
     "brand": "Nike",
-    "price": 11990,
-    "category": "lifestyle",
+    "price": 14990,
+    "category": "running",
     "sizes": [
       41,
       42,
@@ -181,14 +182,14 @@
       "sole": "#4A4A50",
       "toe": "#18181B"
     },
-    "high": true
+    "isNew": true
   },
   {
-    "id": "cortez",
-    "name": "Cortez",
+    "id": "vomero-5",
+    "name": "Zoom Vomero 5",
     "brand": "Nike",
-    "price": 10990,
-    "category": "lifestyle",
+    "price": 17490,
+    "category": "running",
     "sizes": [
       39,
       40,
@@ -203,14 +204,13 @@
       "accent": "#5E5E64",
       "sole": "#EDEDEF",
       "toe": "#9A9AA1"
-    },
-    "isNew": true
+    }
   },
   {
-    "id": "air-max-270",
-    "name": "Air Max 270",
+    "id": "silver-runner",
+    "name": "Silver Runner",
     "brand": "Nike",
-    "price": 15490,
+    "price": 13990,
     "category": "running",
     "sizes": [
       38,
@@ -229,11 +229,11 @@
     }
   },
   {
-    "id": "killshot-2",
-    "name": "Killshot 2",
+    "id": "initiator",
+    "name": "Initiator",
     "brand": "Nike",
-    "price": 12490,
-    "category": "lifestyle",
+    "price": 9990,
+    "category": "running",
     "sizes": [
       40,
       41,
@@ -248,30 +248,6 @@
       "accent": "#FF6A13",
       "sole": "#EDEDEF",
       "toe": "#2E2E33"
-    }
-  },
-  {
-    "id": "air-max-plus",
-    "name": "Air Max Plus",
-    "brand": "Nike",
-    "price": 19990,
-    "category": "running",
-    "sizes": [
-      38,
-      39,
-      40,
-      41,
-      42,
-      43,
-      44,
-      45
-    ],
-    "likes": 77,
-    "palette": {
-      "upper": "#C4C4C9",
-      "accent": "#18181B",
-      "sole": "#8A8A91",
-      "toe": "#A5A5AA"
     }
   }
 ]

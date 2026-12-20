@@ -20,10 +20,10 @@ describe('products', () => {
   it('считает корзину', () => {
     const items = [
       { productId: 'af1-07', size: 42, qty: 2 },
-      { productId: 'air-max-90', size: 41, qty: 1 },
+      { productId: 'vomero-5', size: 41, qty: 1 },
     ];
     expect(cartCount(items)).toBe(3);
-    expect(cartTotal(items)).toBe(14990 * 2 + 16990);
+    expect(cartTotal(items)).toBe(14990 * 2 + 17490);
   });
 });
 
